@@ -1,0 +1,11 @@
+{
+  "name": "pr-label-validator",
+  "version": "1.0.0",
+  "description": "Validate PR labels in pull requests",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.0",
+    "@actions/github": "^6.0.0"
+  }
+}
