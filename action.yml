@@ -1,0 +1,19 @@
+name: 'PR Label Validator'
+description: 'Validate that pull requests have required labels'
+author: 'Major126'
+branding:
+  icon: 'check-square'
+  color: 'green'
+inputs:
+  required-labels:
+    description: 'Comma-separated list of required labels'
+    required: true
+    default: 'needs-review'
+outputs:
+  valid:
+    description: 'Whether all required labels are present (true/false)'
+  missing:
+    description: 'Comma-separated list of missing labels'
+runs:
+  using: 'node20'
+  main: 'index.js'
